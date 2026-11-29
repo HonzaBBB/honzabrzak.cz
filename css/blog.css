@@ -126,6 +126,14 @@
 
 .article-note p:last-child { margin-bottom: 0; }
 
+/* ── Zdroje ──────────────────────────────── */
+
+.article-body > ol.article-sources {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-slate);
+}
+
 /* ── Shrnutí ─────────────────────────────── */
 
 .article-summary {
@@ -148,25 +156,9 @@
 /* ── Autor a výzva na konci ──────────────── */
 
 .article-author {
-  display: grid;
-  grid-template-columns: 96px 1fr;
-  gap: var(--space-3);
-  align-items: start;
   margin-top: var(--space-6);
   padding-top: var(--space-4);
   border-top: var(--border-hairline);
-}
-
-.article-author img {
-  width: 96px;
-  height: 96px;
-  object-fit: cover;
-  object-position: top;
-}
-
-.article-author h2 {
-  font-size: 20px;
-  margin-bottom: var(--space-1);
 }
 
 .article-author p {
@@ -231,7 +223,7 @@
 .post-featured { margin-bottom: var(--space-8); }
 
 .post-featured h2 {
-  font-size: 40px;
+  font-size: 30px;
   line-height: 1.1;
   margin: var(--space-1) 0 var(--space-2);
 }
@@ -239,12 +231,21 @@
 .post-featured h2 a:hover { color: var(--color-brand); }
 
 .post-featured p {
-  font-size: 20px;
+  font-size: 18px;
   line-height: 1.5;
   margin-bottom: var(--space-2);
 }
 
 .post-featured .btn-row { margin-top: var(--space-3); }
+
+.link-more {
+  color: var(--color-brand);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link-more:hover { color: var(--color-brand-800); }
 
 .blog-section-title {
   font-family: var(--font-mono);
@@ -293,12 +294,10 @@
   .article-body { font-size: 17px; }
   .article-body h2 { font-size: 24px; }
   .article-summary { padding: var(--space-3); }
-  .article-author { grid-template-columns: 64px 1fr; }
-  .article-author img { width: 64px; height: 64px; }
   .blog-intro { grid-template-columns: 56px 1fr; }
   .blog-intro img { width: 56px; height: 56px; }
-  .post-featured h2 { font-size: 30px; }
-  .post-featured p { font-size: 18px; }
+  .post-featured h2 { font-size: 24px; }
+  .post-featured p { font-size: 17px; }
   .post-upcoming li { font-size: 19px; }
   .blog-cta { padding: var(--space-3); }
 }
