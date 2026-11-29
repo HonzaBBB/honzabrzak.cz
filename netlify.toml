@@ -26,6 +26,13 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
+# Soubory ke stažení (Markdown): stáhnout jako soubor, čeština v UTF-8
+[[headers]]
+  for = "/ke-stazeni/*"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Content-Disposition = "attachment"
+
 # Pretty URLs: /cenik → /cenik/ (Netlify to dělá defaultně u složek s index.html)
 
 # 301 — stará Tilda URL (podtržítko) → nová se spojovníkem
