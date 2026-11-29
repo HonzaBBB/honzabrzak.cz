@@ -38,6 +38,12 @@
   color: var(--color-ink);
 }
 
+/* Tlačítko ke stažení pod perexem */
+.article-download {
+  justify-content: center;
+  margin: var(--space-4) 0;
+}
+
 .article-byline {
   display: flex;
   align-items: center;
@@ -94,6 +100,13 @@
 }
 
 .article-body a:hover { color: var(--color-brand-800); }
+
+/* Tlačítka v textu článku: nepřebírat barvu a podtržení odkazů */
+.article-body a.btn { text-decoration: none; }
+.article-body a.btn-primary,
+.article-body a.btn-primary:hover { color: var(--color-paper); }
+.article-body a.btn-secondary { color: var(--color-brand-800); }
+.article-body a.btn-secondary:hover { color: var(--color-paper); }
 
 .article-body h3 {
   font-size: 22px;
